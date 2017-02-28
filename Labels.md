@@ -57,20 +57,6 @@ These labels call out bugs that need particular attention:
 - **Now**:  People are badly blocked with no workaround; the issue has priority over any other work, and ideally will be resolved within 24 hours.
 - **Soon**:  People can work around the issue but it’s painful.  The issue must be resolved during the current sprint.
 
-## Progress pre-resolution
-
-![image](https://cloud.githubusercontent.com/assets/20570/11489812/8ce9d9e0-9787-11e5-8d00-c95d146ec3db.png)
-
-The labels define how a bug was resolved when the issue was closed:
-- **Answered**:  This applies only to Questions, and is self-explanatory.
-- **By Design**:  The behavior reported in the issue is actually correct.
-- **Duplicate**:  An earlier issue is already tracking this behavior (the developer resolving a duplicate should link to the other issue in the text).
-- **External**:  It was a real bug, but not in the code in this repo.  (A link to the actionable issue on the alternate database/repo should be listed in the text of the bug.)
-- **Fixed**:  Self-explanatory.
-- **Not Applicable**: The issue is not relevant to code in this repo and is not an external issue. 
-- **Not Reproducible**:  The developer couldn’t reproduce the bug.
-- **Won’t Fix**:  A real bug, but Triage feels that the issue is not impactful enough to spend time on.
-
 ## Verification post-resolution
 
 ![image](https://cloud.githubusercontent.com/assets/20570/11489846/caa201d6-9787-11e5-9e4c-22090b92a666.png)
